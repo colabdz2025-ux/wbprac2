@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Productivity Dashboard</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-container">
+      <h1 class="app-title">📊 Productivity Dashboard</h1>
+      <div class="header-actions">
+        <button id="add-todo-btn" class="btn btn-primary" title="Add ToDo Widget">
+          <span class="btn-icon">✓</span> Add ToDo
+        </button>
+        <button id="add-quote-btn" class="btn btn-primary" title="Add Quote Widget">
+          <span class="btn-icon">💡</span> Add Quote
+        </button>
+        <button id="add-weather-btn" class="btn btn-success" title="Add Weather Widget">
+          <span class="btn-icon">🌤️</span> Add Weather
+        </button>
+        <button id="add-news-btn" class="btn btn-info" title="Add News Widget">
+          <span class="btn-icon">📰</span> Add News
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div id="dashboard-container" class="dashboard-grid"></div>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2025 Personal Productivity Dashboard | Built with OOP & ES6 Modules</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
